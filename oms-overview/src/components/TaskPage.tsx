@@ -6,7 +6,7 @@ interface TaskFormData {
   description: string;
   startDate: string;
   endDate: string;
-  priority: string;   // ✅ renamed from type
+  type: string;
   mill: string;
   department: string;
   process: string;
@@ -24,7 +24,7 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
     description: '',
     startDate: '',
     endDate: '',
-    priority: '',
+    type: '',
     mill: '',
     department: '',
     process: '',
@@ -37,7 +37,7 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
         description: '',
         startDate: initialData.startDate,
         endDate: '',
-        priority: '',
+        type: initialData.type,
         mill: '',
         department: '',
         process: '',
@@ -62,9 +62,9 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
     const newItem: ListItem = {
       id: initialData?.id || Date.now().toString(),
       title: formData.title,
-      type: 'task', // ✅ always 'task' for TaskPage
+      type: formData.type || 'Task',
       startDate: formData.startDate,
-      createdAt: initialData?.createdAt || new Date().toISOString(),
+      createdAt: initialData?.createdAt || new Date().toLocaleDateString(),
     };
     if (onSave) {
       onSave(newItem);
@@ -88,9 +88,9 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
             />
           </div>
           <div className="form-group">
-            <label htmlFor="priority">Priority</label>
-            <select id="priority" name="priority" value={formData.priority} onChange={handleChange}>
-              <option value="">Select Priority</option>
+            <label htmlFor="type">Type</label>
+            <select id="type" name="type" value={formData.type} onChange={handleChange}>
+              <option value="">Select Type</option>
               <option value="urgent">Urgent</option>
               <option value="normal">Normal</option>
               <option value="low">Low Priority</option>
@@ -98,7 +98,6 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
           </div>
         </div>
 
-        {/* Dates */}
         <div className="form-row">
           <div className="form-group">
             <label htmlFor="startDate">Start Date</label>
@@ -122,7 +121,6 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
           </div>
         </div>
 
-        {/* Mill & Department */}
         <div className="form-row">
           <div className="form-group">
             <label htmlFor="mill">Mill</label>
@@ -144,7 +142,6 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
           </div>
         </div>
 
-        {/* Process */}
         <div className="form-row">
           <div className="form-group">
             <label htmlFor="process">Process</label>
@@ -157,7 +154,6 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
           </div>
         </div>
 
-        {/* Description */}
         <div className="form-group full-width">
           <label htmlFor="description">Description</label>
           <textarea
@@ -170,7 +166,6 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
           />
         </div>
 
-        {/* Actions */}
         <div className="form-actions">
           <button type="submit" className="btn-primary">
             {initialData ? 'Update Task' : 'Save Task'}
@@ -184,7 +179,7 @@ const TaskPage: React.FC<TaskPageProps> = ({ onSave, onCancel, initialData }) =>
                 description: '',
                 startDate: '',
                 endDate: '',
-                priority: '',
+                type: '',
                 mill: '',
                 department: '',
                 process: '',
