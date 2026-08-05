@@ -1,0 +1,90 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #222;
+  padding: 20px;
+}
+
+.App-main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.App-main h1 {
+  margin-bottom: 10px;
+}
+
+.app-description {
+  margin-bottom: 24px;
+  color: #444;
+}
+
+.example-section {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(28, 41, 75, 0.08);
+  padding: 20px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.example-info {
+  margin-bottom: 16px;
+  color: #555;
+}
+
+.example-card {
+  border: 1px solid #dbe2ec;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fafbff;
+  margin-top: 12px;
+}
+
+.example-result {
+  margin-top: 18px;
+}
+
+.example-input {
+  width: 100%;
+  max-width: 380px;
+  padding: 10px 12px;
+  margin-top: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #cfd8e7;
+  border-radius: 6px;
+}
+
+.example-button {
+  padding: 10px 18px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.example-button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 640px) {
+  .App {
+    padding: 16px;
+  }
+
+  .example-card,
+  .example-section {
+    padding: 16px;
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

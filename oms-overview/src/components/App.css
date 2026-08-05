@@ -73,7 +73,7 @@
   width: 20px;
   text-align: center;
   margin-right: 0.5rem;
-  font-size: 1.0rem;
+  font-size: 1rem;
 }
 
 .sidebar-label {
@@ -123,7 +123,9 @@
   flex-direction: column;
 }
 .app-right {
-  transition: width 200ms ease, padding 200ms ease;
+  transition:
+    width 200ms ease,
+    padding 200ms ease;
 }
 .app-right.collapsed {
   width: 0;
@@ -164,7 +166,6 @@
   cursor: pointer;
 }
 
-
 .filter-area {
   display: flex;
   gap: 10px;
@@ -177,7 +178,7 @@
 }
 
 .filter-area button {
-  background: #4CAF50;
+  background: #4caf50;
   color: white;
   border: none;
   padding: 6px 12px;
@@ -388,7 +389,9 @@
   font-size: 0.95rem;
   font-family: inherit;
   background-color: #fff;
-  transition: border-color 200ms ease, box-shadow 200ms ease;
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease;
 }
 
 .form-group input:focus,
@@ -427,13 +430,14 @@
 }
 
 .btn-create {
-  background-color: #4CAF50;
+  background-color: #4caf50;
   color: white;
   padding: 10px 20px;
   font-size: 16px;
   border: none;
   cursor: pointer;
   margin-bottom: 10px;
+  width: 100px;
 }
 
 .button-pane {
@@ -444,7 +448,7 @@
 }
 
 .button-pane button {
-  background-color: #2196F3;
+  background-color: #2196f3;
   color: white;
   padding: 8px 16px;
   border: none;
@@ -697,7 +701,6 @@
 
 /* Summary List Styling */
 
-
 .summary-item {
   padding: 1rem;
   background-color: #f8f9fa;
@@ -732,7 +735,6 @@
   color: #007bff;
 }
 
-
 .tab-section {
   padding: 20px;
 }
@@ -751,7 +753,7 @@
 }
 
 .tab-active {
-  background: #2196F3;
+  background: #2196f3;
   color: white;
 }
 
@@ -773,7 +775,7 @@
 }
 
 .filter-area button {
-  background: #4CAF50;
+  background: #4caf50;
   color: white;
   border: none;
   padding: 6px 12px;
@@ -791,6 +793,3 @@
   padding: 8px;
   height: 40px; /* ensures visible empty cells */
 }
-
-
-
