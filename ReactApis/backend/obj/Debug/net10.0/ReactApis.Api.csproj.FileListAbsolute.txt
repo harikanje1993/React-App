@@ -32,3 +32,4 @@ D:\react\ReactApis\backend\obj\Debug\net10.0\refint\ReactApis.Api.dll
 D:\react\ReactApis\backend\obj\Debug\net10.0\ReactApis.Api.pdb
 D:\react\ReactApis\backend\obj\Debug\net10.0\ReactApis.Api.genruntimeconfig.cache
 D:\react\ReactApis\backend\obj\Debug\net10.0\ref\ReactApis.Api.dll
+D:\react\ReactApis\backend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
